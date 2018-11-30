@@ -6,7 +6,7 @@ Hans Kristjan Urm
 Rain Trubetski
 
 Tiimisisene tööjaotus:
-Mõlemad tiimiliikmed lõid ühe vahelehe ning panustasid avalehe koostamisele.
+<br>Mõlemad tiimiliikmed lõid ühe vahelehe ning panustasid avalehe koostamisele.
 
 Mis raskused esinesid ja mida õppisime:
 Hans Kristjan Urm : Suurimaks raskuseks osutus esmalt githubi kasutama õppimine ning seejärel CSS'ist arusaamine,
