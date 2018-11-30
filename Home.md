@@ -12,6 +12,6 @@ Mis raskused esinesid ja mida õppisime:
 <br>Hans Kristjan Urm : Suurimaks raskuseks osutus esmalt githubi kasutama õppimine ning seejärel CSS'ist arusaamine,
 samuti ei saanud algselt tööle YouTube videosi oma veebilehel. Töö käigus õppisingi, kuidas töötab HTML ja CSS, sest ei olnud varasemalt kokku puutunud kummagagi ning natukene uurisin ning õppisin kuidas töötab javascript.
 
-<br>Rain Trubetski:
+<br>Rain Trubetski: Kõige raskemaks osaks oli CSS'i mõistmine ja implementeerimine, eriti videote ja piltide koha pealt. Samamoodi ei saanud ma alguses Youtube'i videoid tööle. Õppisin kuidas luua basic veebilehte HTML'i ja CSS'i kasutades, sest ei olnud ka varem kokku puutunud asjaga.
 
 
